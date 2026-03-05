@@ -2,6 +2,9 @@
 ## Slogan: Nghỉ ngơi tử tế hay Làm việc tử tế? Để chúng mình lo.
 
 **Giới thiệu dự án**
+
+***
+
 Bạn đang nhìn chằm chằm vào màn hình laptop nhưng chữ không vào đầu? Bạn tự hỏi mình đang bị kiệt sức (burnout) cần nghỉ ngơi, hay chỉ đơn giản là đang trì hoãn (procrastination) vì lười?
 
 Việc tự đánh giá sai thường dẫn đến hai hệ lụy: hoặc là bạn cố ép bản thân làm việc khi đã cạn kiệt dẫn đến stress, hoặc là bạn nuông chiều cái lười và bỏ lỡ deadline quan trọng.
