@@ -15,3 +15,21 @@ graph TD
     E --> F2[Mức 3-4: Đang mơ hồ - Lời khuyên thay đổi môi trường]
     E --> F3[Mức 5-6: Lười thật - Lời khuyên làm việc ngay]
     F1 & F2 & F3 --> G[Kết thúc & Chia sẻ kết quả]
+```
+
+
+### 2. Luồng xem lại Lịch sử & Xu hướng (History Flow)
+Giúp người dùng nhìn lại dữ liệu để nhận ra thói quen của bản thân.
+
+```mermaid
+graph LR
+    A[Màn hình chính] --> B[Chọn mục Lịch sử]
+    B --> C[Hiển thị danh sách các lần chẩn đoán]
+    C --> D[Chọn xem Biểu đồ xu hướng tuần]
+    D --> E{Phân tích}
+    E --> F[Người dùng nhận ra thời điểm thường xuyên lười/mệt]
+    F --> G[Đóng ứng dụng]
+```
+
+
+[🛠 MVP Features](MVP-Features) | [🏠 Home](Home)
