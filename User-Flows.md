@@ -7,7 +7,7 @@ Dưới đây là sơ đồ luồng người dùng cho hai tính năng quan tr�
 
 ```mermaid
 graph TD
-    A[Bắt đầu App] --> B{Nhấn nút bắt đầu}
+    A[Bắt đầu App] --> B{Nhấn nút khởi động}
     B --> C[Trả lời bộ câu hỏi 10-12 câu]
     C --> D[Hệ thống tính toán trọng số]
     D --> E{Phân loại 6 mức độ}
