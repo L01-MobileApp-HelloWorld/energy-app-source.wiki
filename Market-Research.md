@@ -46,11 +46,11 @@
 
 | Tiêu chí | Forest | Habitica | Daylio | ChatGPT | Focus To-Do | **Mệt thật hay lười thật?** |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Hỗ trợ ra quyết định** | ❌ | ❌ | ❌ | ⚠️ | ❌ | ✅ **CỰC NHANH** |
-| **Kiểm tra tâm lý** | ❌ | ❌ | ✅ | ⚠️ | ❌ | ✅ **CHUYÊN SÂU** |
-| **Ngôn ngữ cá tính** | ⚠️ | ✅ | ❌ | ⚠️ | ❌ | ✅ **HÀI HƯỚC** |
-| **Thời gian nhập liệu** | ⚡ Nhanh | ⏰ Lâu | ⚡ Nhanh | ⏰ Rất lâu | ⚡ Nhanh | ⚡ **SIÊU NHANH (<3 phút)** |
-| **Giải pháp tức thì** | ❌ | ❌ | ❌ | ✅ | ⚠️ | ✅ **TRỌNG TÂM** |
+| **Hỗ trợ ra quyết định** | Không | Không | Không | Gián tiếp | không |  ✅**CỰC NHANH** |
+| **Kiểm tra tâm lý** | Không | Không | Có | Gián tiếp | Không |  ✅**CHUYÊN SÂU** |
+| **Ngôn ngữ cá tính** | Gián tiếp | Có | Không | Gián tiếp | Không | ✅**HÀI HƯỚC** |
+| **Thời gian nhập liệu** | Nhanh | Lâu | Nhanh | Rất lâu | Nhanh | ✅**SIÊU NHANH (<3 phút)** |
+| **Giải pháp tức thì** | Không | Không | Không | Có | Không | ✅ **TRỌNG TÂM** |
 
 ## 3. Khoảng trống thị trường (Market Gaps)
 
