@@ -47,7 +47,7 @@
 | **Hỗ trợ ra quyết định** | Không | Không | Không | Gián tiếp | không |  **CỰC NHANH** |
 | **Kiểm tra tâm lý** | Không | Không | Có | Gián tiếp | Không |  **CHUYÊN SÂU** |
 | **Ngôn ngữ cá tính** | Gián tiếp | Có | Không | Gián tiếp | Không | **HÀI HƯỚC** |
-| **Thời gian nhập liệu** | Nhanh | Lâu | Nhanh | Rất lâu | Nhanh | **SIÊU NHANH (<3 phút)** |
+| **Thời gian nhập liệu** | Nhanh | Lâu | Nhanh | Rất lâu | Nhanh | **SIÊU NHANH (<1 phút)** |
 | **Giải pháp tức thì** | Không | Không | Không | Có | Không |  **TRỌNG TÂM** |
 
 ## 3. Khoảng trống thị trường (Market Gaps)
