@@ -36,29 +36,31 @@
 
 ```mermaid
 quadrantChart
-    title Impact-Effort Matrix: Energy App Features
-    x-axis Low Effort --> High Effort
-    y-axis Low Impact --> High Impact
-    quadrant-1 Big Bets (Cần đầu tư)
-    quadrant-2 Quick Wins (Làm ngay)
-    quadrant-3 Fill-ins (Làm khi rảnh)
-    quadrant-4 Thankless Tasks (Cân nhắc bỏ)
+    title "Impact-Effort Matrix: Energy App Features"
+    x-axis "Low Effort" --> "High Effort"
+    y-axis "Low Impact" --> "High Impact"
+    quadrant-1 "Big Bets (Cần đầu tư)"
+    quadrant-2 "Quick Wins (Làm ngay)"
+    quadrant-3 "Fill-ins (Làm khi rảnh)"
+    quadrant-4 "Thankless Tasks (Cân nhắc bỏ)"
     
-    %% Quick Wins: Impact cao (4-5), Effort thấp (1-2)
-    "F01: Bộ câu hỏi": [0.25, 0.95]
-    "F02: Thuật toán": [0.25, 0.90]
-    "F03: Kết quả": [0.15, 0.85]
-    "F08: Cá tính hóa": [0.15, 0.75]
+    %% Quick Wins: Tác động cao, Công sức thấp (Góc trên bên trái)
+    "F01: Bộ câu hỏi": [0.25, 0.90]
+    "F02: Thuật toán": [0.25, 0.85]
+    "F03: Kết quả": [0.15, 0.80]
+    "F08: Cá tính hóa": [0.20, 0.70]
     
-    %% Big Bets / Strategic: Impact trung bình-cao, Effort trung bình-cao
-    "F04: Lịch sử": [0.55, 0.60]
-    "F05: Thống kê": [0.75, 0.55]
-    "F06: Notification": [0.80, 0.50]
+    %% Big Bets: Tác động cao, Công sức cao (Góc trên bên phải)
+    "F04: Lịch sử": [0.60, 0.65]
+    "F05: Thống kê": [0.75, 0.60]
+    "F06: Notification": [0.80, 0.55]
     
-    %% Fill-ins / Thankless: Impact thấp, Effort thấp-cao
+    %% Fill-ins: Tác động thấp, Công sức thấp (Góc dưới bên trái)
     "F07: Chia sẻ": [0.35, 0.35]
-    "F09: Dark mode": [0.55, 0.30]
-    "F10: Đa ngôn ngữ": [0.85, 0.25]
+    
+    %% Thankless Tasks: Tác động thấp, Công sức cao (Góc dưới bên phải)
+    "F09: Dark mode": [0.65, 0.30]
+    "F10: Đa ngôn ngữ": [0.85, 0.20]
 ```
 
 ## 3. Tính năng MVP (First Release)
