@@ -14,7 +14,7 @@ Dưới đây là sơ đồ luồng người dùng cho **2 tính năng quan tr�
 
 ```mermaid
 graph TD
-    A[Màn hình chính<br/>Hiển thị câu hỏi<br/>"Bạn cảm thấy thế nào?"] --> B{Nhấn nút<br/>"BẮT ĐẦU KIỂM TRA"}
+    A[Màn hình chính<br/>Hiển thị câu hỏi<br/>Bạn cảm thấy thế nào?] --> B{Nhấn nút<br/>BẮT ĐẦU KIỂM TRA}
     
     B --> C[Câu hỏi 1/12<br/>"Bạn ngủ được mấy tiếng?"]
     C --> D[Câu hỏi 2/12<br/>"Hôm nay bạn đã làm gì?"]
