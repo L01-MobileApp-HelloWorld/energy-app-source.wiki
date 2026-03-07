@@ -3,15 +3,17 @@
 
 ## 1. KHUNG CANVAS 9 KHỐI
 
-| **Đối tác chính (Key Partners)** | **Hoạt động chính (Key Activities)** | **Giá trị mang lại (Value Propositions)** | **Quan hệ khách hàng (Customer Relationships)** | **Phân khúc khách hàng (Customer Segments)** |
-|:---|:---|:---|:---|:---|
-| - Chuyên gia tâm lý (tư vấn bộ câu hỏi)<br>- CLB Sinh viên các trường ĐH<br>- Tiktoker/YouTuber mảng Productivity<br>- Các quán cà phê học tập (kênh phân phối offline) | **Phát triển:** Xây dựng thuật toán rule-based (if-else + trọng số)<br>**Nội dung:** Thiết kế bộ câu hỏi 10-12 câu<br>**Marketing:** Sản xuất content TikTok, FB<br>**Vận hành:** Duy trì server, push notification | **1. Ra quyết định nhanh:** Kết quả < 60 giây, cắt đứt sự chần chừ/trì hoãn<br>**2. Hiểu rõ bản thân:** Trực quan hóa 6 mức độ mệt/lười<br>**3. Tối ưu năng suất:** Bảo vệ sức khỏe, tránh cố sức sai thời điểm<br>**4. Khách quan:** Giảm thiểu cảm xúc chi phối (66.7% người dùng gặp vấn đề này) | - **Tự động:** Push notification cá nhân hóa<br>- **Cộng đồng:** Group Facebook chia sẻ tips năng suất<br>- **Cá nhân:** Email báo cáo xu hướng hàng tuần (bản premium) | **Chính:**<br>- Sinh viên IT/Kỹ thuật (18-24 tuổi): Thức khuya, áp lực cao, dễ mất định hướng năng suất<br>- Dân văn phòng/Freelancer (25-34 tuổi): Chạy deadline thường xuyên (≥3-4 ngày/tuần)<br><br>**Phụ:**<br>- Người quan tâm sức khỏe tinh thần |
-| | **Nguồn lực chính (Key Resources)** | | **Kênh phân phối (Channels)** | |
-| | - Đội ngũ phát triển (1-2 dev)<br>- Bộ câu hỏi đã chuẩn hóa<br>- Dữ liệu khảo sát từ 12 người dùng<br>- Hệ thống Firebase (backend)<br>- Brand identity (tên, slogan, thiết kế) | | **Thu hút:**<br>- Group Facebook (SV IT, Lập trình, Năng suất)<br>- TikTok (Tips năng suất, clip hài hước về "lười")<br>- Review từ KOLs nhỏ<br><br>**Duy trì:**<br>- Push notification cá nhân hóa<br>- Google Play/App Store | |
+| **Problem** (Vấn đề) | **Solution** (Giải pháp) | **Value Propositions** (Giá trị) |
+| :--- | :--- | :--- |
+| • Sự mơ hồ giữa kiệt sức (Burnout) và trì hoãn (Procrastination).<br>• "Tê liệt quyết định" dẫn đến lãng phí thời gian.<br>• Thiếu một công cụ chẩn đoán khách quan, không cảm tính. | • Hệ thống Quiz 10-12 câu hỏi tương tác nhanh.<br>• Thuật toán trọng số phân tích 6 trạng thái năng lượng.<br>• Đưa ra "mệnh lệnh" hành động tức thì (Actionable Advice). | • **Quyết định khách quan**: Loại bỏ sự phân vân bằng thuật toán.<br>• **Trải nghiệm cá tính**: Ngôn ngữ hài hước, gần gũi như một người bạn.<br>• **Tiết kiệm năng lượng não bộ**: Không cần gõ, chỉ cần chạm. |
 
-| **Cơ cấu chi phí (Cost Structure)** | **Dòng doanh thu (Revenue Streams)** |
-|:---|:---|
-| **Chi phí cố định:**<br>- Phí tài khoản developer Google (25$/năm)<br>- Phí tài khoản developer Apple (99$/năm)<br><br>**Chi phí vận hành:**<br>- Firebase/Hosting (≈ 500.000đ/tháng)<br>- Tên miền (nếu có)<br><br>**Chi phí marketing:**<br>- Sản xuất content (0đ nếu tự làm)<br>- Chạy quảng cáo (giai đoạn sau)<br><br>**Chi phí nhân sự:**<br>- Thời gian phát triển (10-12 tuần) | **Freemium (Miễn phí):**<br>- 87.5% user đồng ý xem quảng cáo để dùng miễn phí<br>- Doanh thu từ quảng cáo (AdMob, Facebook Audience)<br><br>**Premium (Trả phí):**<br>- Xóa quảng cáo<br>- Mở khóa lịch sử & biểu đồ xu hướng<br>- Lời khuyên chuyên sâu hơn<br>- Giá dự kiến: 19.000đ - 29.000đ/tháng<br><br>**Tiềm năng khác:**<br>- Affiliate (giới thiệu sách, khóa học năng suất)<br>- Donation (ủng hộ phát triển) |
+| **Customer Segments** (Khách hàng) | **Unfair Advantage** (Lợi thế) | **Key Metrics** (Chỉ số) |
+| :--- | :--- | :--- |
+| • Sinh viên hệ kỹ thuật (áp lực deadline cao).<br>• Freelancer làm việc độc lập dễ mất kỷ luật.<br>• Nhóm người trẻ gặp hội chứng cầu toàn. | • Thuật toán Rule-based tối ưu cho tâm lý học năng suất.<br>• UI/UX tối giản: "Zero-learning curve".<br>• Nội dung cá tính hóa sâu (Tone-of-voice độc bản). | • Tỷ lệ hoàn thành bài Test (Completion Rate).<br>• Số lần quay lại sử dụng trong tuần (Weekly Active Users).<br>• Tỷ lệ thực hiện theo lời khuyên. |
+
+| **Channels** (Kênh tiếp cận) | **Cost Structure** (Chi phí) | **Revenue Streams** (Doanh thu) |
+| :--- | :--- | :--- |
+| • Cộng đồng sinh viên, Group "Cứu vãn Deadline".<br>• TikTok/Reels chia sẻ về "Năng suất lành mạnh".<br>• Truyền miệng (Viral nhờ kết quả hài hước). | • Phí duy trì Cloud/Firebase.<br>• Chi phí thiết kế & vận hành nội dung.<br>• Phí đăng ký cửa hàng ứng dụng (Google Play). | • Quảng cáo hiển thị (không gây phiền).<br>• Gói Premium (Mở khóa thống kê sâu & Tips nâng cao).<br>• Tiếp thị liên kết (Gợi ý sản phẩm nghỉ ngơi/làm việc). |
 
 ---
 
