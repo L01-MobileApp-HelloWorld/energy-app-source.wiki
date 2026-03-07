@@ -34,7 +34,6 @@
 
 *Công thức ưu tiên = Impact² / Effort (Ưu tiên cao hơn cho Impact lớn)*
 
-```mermaid
 quadrantChart
     title Impact-Effort Matrix: Energy App Features
     x-axis Low Effort --> High Effort
@@ -59,7 +58,6 @@ quadrantChart
     "F07: Chia sẻ": [0.35, 0.35]
     "F09: Dark mode": [0.55, 0.30]
     "F10: Đa ngôn ngữ": [0.85, 0.25]
-```
 
 
 ## 3. Tính năng MVP (First Release)
