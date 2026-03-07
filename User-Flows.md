@@ -63,7 +63,75 @@ graph LR
     G --> I
     H --> I["Quay lại danh sách<br/>hoặc đóng app"]
 ```
+---
 
+## MỞ RỘNG: Các luồng ngoại lệ (Exception Flows)
+
+
+### 1.1 Luồng xử lý khi người dùng thoát giữa chừng
+
+**Tình huống:** Người dùng đang trả lời câu hỏi thì có việc đột xuất và thoát app.
+
+```mermaid
+graph TD
+    A[Người dùng đang ở<br/>câu hỏi X/12] --> B{Thoát app<br/>giữa chừng}
+    
+    B --> C[Hệ thống tự động<br/>lưu tiến trình hiện tại]
+    
+    C --> D[Lần sau mở app]
+    D --> E{Hiển thị dialog:<br/>"Bạn đang làm dở bài kiểm tra"}
+    
+    E --> F[Chọn "Tiếp tục"]
+    E --> G[Chọn "Làm lại"]
+    
+    F --> H[Quay lại đúng câu X<br/>Giữ nguyên câu trả lời cũ]
+    G --> I[Reset về câu 1<br/>Xóa tiến trình cũ]
+    
+    H --> J[Hoàn thành bài kiểm tra]
+    I --> J
+```
+### 2.2 Luồng xử lý khi người dùng muốn sửa câu trả lời trước đó
+**Tình huống:** Người dùng đang ở câu hỏi cuối và nhận ra đã trả lời sai ở câu hỏi trước.
+
+```mermaid
+graph TD
+    A[Người dùng đang ở<br/>câu hỏi 10/12] --> B{Nhận ra<br/>trả lời sai ở câu 3}
+    
+    B --> C[Nhấn nút "Quay lại"<br/>nhiều lần hoặc<br/>nhấn vào thanh tiến trình]
+    
+    C --> D[Quay về câu 3<br/>Hiển thị câu trả lời cũ]
+    
+    D --> E[Sửa câu trả lời]
+    E --> F[Hệ thống tự động<br/>cập nhật điểm số]
+    
+    F --> G{Chuyển tiếp}
+    G --> H[Nhấn "Tiếp tục"<br/>để đi tiếp]
+    G --> I[Nhấn "Hoàn thành sau"<br/>để về màn hình kết quả]
+    
+    H --> J[Quay về câu 10<br/>Giữ nguyên các câu khác]
+    J --> K[Hoàn thành bài kiểm tra]
+    I --> K
+```
+
+### 2.4 Luồng xử lý khi người dùng nhập dữ liệu không hợp lệ
+**Tình huống:** Người dùng bỏ qua câu hỏi hoặc chọn đáp án không phù hợp.
+
+```mermaid
+graph TD
+    A[Người dùng đang trả lời] --> B{Có bỏ sót<br/>câu hỏi không?}
+    
+    B -->|Có| C[Hiển thị cảnh báo:<br/>"Bạn chưa trả lời câu X"]
+    B -->|Không| D[Tiếp tục bình thường]
+    
+    C --> E[Nhấn "Quay lại"<br/>hoặc "Bỏ qua"]
+    
+    E --> F{Nếu chọn "Bỏ qua"}
+    F --> G[Gán giá trị mặc định<br/>cho câu hỏi đó]
+    F --> H[Nhấn "Quay lại"<br/>để trả lời]
+    
+    G --> I[Tính điểm dựa trên<br/>giá trị mặc định]
+    H --> A
+```
 ## 3. Kịch bản người dùng mẫu (User Scenarios)
 
 ### Scenario A: Sinh viên (Minh - Năm 2)
