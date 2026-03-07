@@ -42,3 +42,22 @@ graph TD
     Q -- "Chia sẻ" --> R["Chia sẻ kết quả lên<br/>Facebook/Zalo dạng ảnh"]
     Q -- "Làm lại" --> A
     Q -- "Thoát" --> S[Kết thúc]
+```
+### 2. Luồng xem lại lịch sử & xu hướng (History & Trends Flow)
+### Mô tả
+Giúp người dùng nhìn lại các lần đánh giá trước, nhận ra thói quen và xu hướng của bản thân theo thời gian.
+``` mermaid
+graph LR
+    A[Màn hình chính] --> B[Nhấn tab "LỊCH SỬ"<br/>ở Bottom Navigation]
+    
+    B --> C[Hiển thị danh sách<br/>các lần đã kiểm tra]
+    
+    C --> D{Người dùng chọn?}
+    
+    D -->|Chọn một ngày cụ thể| E[Xem chi tiết kết quả<br/>của ngày đó]
+    D -->|Chọn "XEM BIỂU ĐỒ"| F[Hiển thị biểu đồ xu hướng<br/>theo tuần/tháng]
+    
+    E --> G[Có thể xóa kết quả<br/>hoặc quay lại]
+    F --> H[Nhận xét tự động<br/>"Tuần này bạn hay mệt vào thứ 4"]
+    
+    G & H --> I[Quay lại danh sách<br/>hoặc đóng app]
