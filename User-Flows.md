@@ -40,3 +40,4 @@ graph TD
     Q -->|Chia sẻ| R[Chia sẻ kết quả lên<br/>Facebook/Zalo dạng ảnh]
     Q -->|Làm lại| A
     Q -->|Thoát| S[Kết thúc]
+```
