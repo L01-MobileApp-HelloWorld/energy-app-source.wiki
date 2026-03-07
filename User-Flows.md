@@ -62,3 +62,5 @@ graph LR
     
     G --> I
     H --> I["Quay lại danh sách<br/>hoặc đóng app"]
+```
+[🏠 Về trang chủ](Home)
