@@ -1,4 +1,4 @@
-# 🛠 MVP Features & Prioritization
+# MVP Features & Prioritization
 
 ## 1. Danh sách tính năng (Feature List)
 
@@ -37,7 +37,7 @@
 
 ## 3. Tính năng MVP (First Release)
 
-### ✅ Quick Wins (Làm ngay - Impact cao, Effort thấp)
+### Quick Wins (Làm ngay - Impact cao, Effort thấp)
 
 | Tính năng | Lý do chọn |
 |:---|:---|
@@ -46,14 +46,14 @@
 | **F03 - Màn hình kết quả + Lời khuyên** | Hiển thị kết quả ngay lập tức, tạo giá trị cho người dùng. Lời khuyên được viết sẵn (hard-coded). |
 | **F08 - Cá tính hóa (Tone of voice)** | Tạo điểm khác biệt với đối thủ. Chỉ cần đầu tư copywriting, không tốn công code. |
 
-### ⏸️ Cân nhắc sau MVP (Maybes)
+### Cân nhắc sau MVP (Maybes)
 
 | Tính năng | Lý do chưa làm |
 |:---|:---|
 | **F04 - Lịch sử tra cứu** | Cần thiết kế database, có thể làm sau khi core hoàn thiện |
 | **F07 - Chia sẻ kết quả** | Tính năng viral nhưng không ảnh hưởng trải nghiệm chính |
 
-### ❌ Loại bỏ giai đoạn đầu (Hard Slog)
+### Loại bỏ giai đoạn đầu (Hard Slog)
 
 | Tính năng | Lý do loại bỏ |
 |:---|:---|
