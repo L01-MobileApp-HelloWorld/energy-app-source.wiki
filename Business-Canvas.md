@@ -8,7 +8,7 @@
 
 ### UVP chính:
 > **"Trợ lý ra quyết định trong 60 giây - giúp bạn biết chính xác nên LÀM VIỆC hay NGHỈ NGƠI."**
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9bd3a9a4-85ef-495d-87bf-a6a4712e5e87" />
+<img width="962" height="534" alt="image" src="https://github.com/user-attachments/assets/622e0a0e-3c35-4958-8c7a-e749c10e6bf2" />
 
 
 ### So sánh với đối thủ:
