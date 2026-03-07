@@ -2,13 +2,12 @@
 # 📊 Business Model Canvas
 
 ## 1. KHUNG CANVAS 9 KHỐI
-
+<img width="962" height="534" alt="image" src="https://github.com/user-attachments/assets/622e0a0e-3c35-4958-8c7a-e749c10e6bf2" />
 
 ## 2. GIÁ TRỊ KHÁC BIỆT (UNIQUE VALUE PROPOSITION)
 
 ### UVP chính:
 > **"Trợ lý ra quyết định trong 60 giây - giúp bạn biết chính xác nên LÀM VIỆC hay NGHỈ NGƠI."**
-<img width="962" height="534" alt="image" src="https://github.com/user-attachments/assets/622e0a0e-3c35-4958-8c7a-e749c10e6bf2" />
 
 
 ### So sánh với đối thủ:
@@ -21,7 +20,7 @@
 | **To-do list apps** | Quản lý công việc | Giả định người dùng đã sẵn sàng làm | **Giải quyết sự mơ hồ ban đầu** |
 
 ### Lợi thế cạnh tranh bền vững:
-1. **Tốc độ:** Không app nào hiện tại cho kết quả chẩn đoán tâm lý nhanh hơn 60 giây
+1. **Tốc độ:** App có thể cho kết quả chẩn đoán tâm lý trong vòng 60 giây
 2. **Tập trung:** Chỉ làm 1 việc duy nhất - "ra quyết định", không bị nhiễu tính năng
 3. **Dữ liệu hành vi:** Dựa trên khảo sát thực tế từ đúng đối tượng mục tiêu
 
