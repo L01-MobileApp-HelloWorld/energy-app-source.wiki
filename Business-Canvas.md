@@ -10,5 +10,7 @@ Nhóm sử dụng mô hình Canvas để định hình chiến lược kinh doan
 | **Cost Structure** | | **Revenue Streams** | | |
 | - Chi phí vận hành Server<br>- Phí Marketing & Branding | | - Gói Premium (Lời khuyên chuyên sâu + No Ads)<br>- Affiliate các sản phẩm năng suất | | |
 
+<img width="885" height="499" alt="image" src="https://github.com/user-attachments/assets/73515d10-be15-4991-b228-3686e78ec3ae" />
+
 ---
 [🔍 Market Research](Market-Research) | [🛠 MVP Features](MVP-Features)
