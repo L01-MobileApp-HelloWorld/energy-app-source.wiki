@@ -63,4 +63,31 @@ graph LR
     G --> I
     H --> I["Quay lại danh sách<br/>hoặc đóng app"]
 ```
-[🏠 Về trang chủ](Home)
+
+## 3. Kịch bản người dùng mẫu (User Scenarios)
+
+### Scenario A: Sinh viên (Minh - Năm 2)
+> **Bối cảnh:** Minh đã thức đến 3 giờ sáng để làm bài tập. Sáng dậy, cậu cảm thấy uể oải và không biết nên cố gắng học tiếp hay ngủ thêm.
+
+* **Bước 1:** Minh mở ứng dụng **"Really Tired or Really Lazy?"**.
+* **Bước 2:** Trả lời nhanh hệ thống 12 câu hỏi trắc nghiệm trong vòng 2 phút.
+* **Bước 3 - Kết quả:** Hệ thống trả về thông báo: 
+    * **Trạng thái:** `KIỆT SỨC THẬT`
+    * **Chỉ số:** `8/36 điểm`
+* **Bước 4 - Lời khuyên:** *"Ngủ 20 phút ngay! Uống cà phê sau khi dậy. Đừng cố gắng làm việc khi đầu óc không tỉnh táo."*
+* **Hành động:** Minh nghe theo lời khuyên, ngủ chợp mắt 20 phút. Sau khi tỉnh dậy, cậu cảm thấy tỉnh táo hơn và có đủ năng lượng để hoàn thành bài tập còn dang dở.
+
+---
+
+### Scenario B: Freelancer (Hà)
+> **Bối cảnh:** Hà đang ngồi trước máy tính, deadline chỉ còn 3 tiếng nữa nhưng cô không thể tập trung. Cô tự hỏi: *"Mình đang lười hay mình thực sự mệt?"*
+
+* **Bước 1:** Hà mở ứng dụng để tìm câu trả lời khách quan.
+* **Bước 2:** Thực hiện bài kiểm tra phân tích trạng thái hiện tại (Rule-based).
+* **Bước 3 - Kết quả:** Hệ thống phân loại:
+    * **Trạng thái:** `LƯỜI THẬT`
+    * **Chỉ số:** `28/36 điểm`
+* **Bước 4 - Lời khuyên:** *"Bỏ điện thoại ra xa! Bắt đầu chu kỳ Pomodoro 25 phút ngay. Chỉ cần cam kết làm 5 phút đầu tiên thôi."*
+* **Hành động:** Hà nhận ra mình đang trì hoãn, cô áp dụng ngay kỹ thuật Pomodoro. Sau 25 phút tập trung cao độ, cô đã vào "guồng" làm việc và kịp tiến độ deadline.
+
+[🛠 MVP Features](MVP-Features) | [🏠 Về trang chủ](Home)
