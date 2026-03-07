@@ -1,3 +1,18 @@
+# 🔄 User Flows
+
+## Giới thiệu
+Dưới đây là sơ đồ luồng người dùng cho **2 tính năng quan trọng nhất** của MVP, được xây dựng dựa trên kết quả phân tích từ [MVP Features](MVP-Features).
+
+---
+
+## 1. Luồng chẩn đoán trạng thái (Core Diagnostic Flow)
+
+### Mô tả
+Đây là luồng chính, nơi người dùng thực hiện bài kiểm tra để nhận kết quả và lời khuyên. Luồng này chiếm **90% thời gian sử dụng app**.
+
+### Sơ đồ luồng
+
+```mermaid
 graph TD
     A["Màn hình chính<br/>Hiển thị câu hỏi<br/>Bạn cảm thấy thế nào?"] --> B{Nhấn nút<br/>BẮT ĐẦU KIỂM TRA}
     
