@@ -79,7 +79,7 @@ graph TD
     B --> C["Hệ thống tự động<br/>lưu tiến trình hiện tại"]
     
     C --> D["Lần sau mở app"]
-    D --> E{Hiển thị dialog:<br/>"Bạn đang làm dở bài kiểm tra"}
+    D --> E{Hiển thị dialog:<br/>Bạn đang làm dở bài kiểm tra}
     
     E --> F["Chọn Tiếp tục"]
     E --> G["Chọn Làm lại"]
