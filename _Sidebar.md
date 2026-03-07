@@ -6,7 +6,6 @@
 * **[[Business Canvas|Business-Canvas]]**
 * **[[MVP Features|MVP-Features]]**
 * **[[User Flows|User-Flows]]**
-* **[[User Scenarios|User-Scenarios]]**
 
 ---
 
