@@ -89,6 +89,23 @@ quadrantChart
 | **F10 - Đa ngôn ngữ** | Tốn thời gian translate, tập trung vào thị trường Việt Nam trước |
 | **F09 - Dark mode** | Tính năng phụ, không ảnh hưởng đến giá trị cốt lõi |
 
+## Lý do chọn 4 tính năng cho MVP
+
+### Tại sao chọn Bộ câu hỏi (F01) và Thuật toán (F02)?
+Đây là **CỐT LÕI** của ứng dụng. Nếu không có 2 tính năng này, app không khác gì một tờ giấy trắng. Người dùng tải app xuống để được CHẨN ĐOÁN, vì vậy phải có ngay từ đầu.
+
+### Tại sao chọn Màn hình kết quả (F03)?
+Không có màn hình kết quả, người dùng trả lời xong không biết để làm gì. Đây là nơi tạo ra GIÁ TRỊ thực sự cho người dùng.
+
+### Tại sao chọn Cá tính hóa (F08)?
+Đây là ĐIỂM KHÁC BIỆT duy nhất với đối thủ. Nếu bỏ qua, app chỉ là một "bài test tâm lý" bình thường. Gen Z thích sự hài hước, gần gũi.
+
+### Tại sao KHÔNG chọn Push notification (F06)?
+- Cần đầu tư server riêng
+- Phức tạp về mặt kỹ thuật
+- Người dùng có thể bị làm phiền nếu chưa có nhu cầu
+→ Sẽ làm ở giai đoạn sau khi đã có người dùng thực tế
+
 ## 4. Kế hoạch phát triển MVP
 
 ### Tuần 1-2: Nghiên cứu & Thiết kế
