@@ -1,5 +1,3 @@
-# 🔍 Nghiên cứu thị trường
-
 ## 1. Phân tích chi tiết 5 sản phẩm tương tự
 
 ### Forest: Keep Focus
@@ -8,7 +6,7 @@
 | **Mô tả** | App giúp tập trung bằng cách trồng cây ảo. Nếu rời khỏi app, cây sẽ chết. |
 | **Điểm mạnh** | Gamification tốt, tạo động lực trực quan, giao diện dễ thương |
 | **Điểm yếu** | Chỉ giải quyết vấn đề "tập trung", không hỗ trợ quyết định "có nên làm việc không" |
-| **Đối thủ cạnh tranh?** | ⚠️ Gián tiếp |
+| **Đối thủ cạnh tranh?** | Gián tiếp |
 
 ### Habitica
 | | |
@@ -16,7 +14,7 @@
 | **Mô tả** | Biến việc quản lý công việc thành trò chơi nhập vai (RPG) |
 | **Điểm mạnh** | Tính tương tác cao, cộng đồng mạnh, tạo thói quen tốt |
 | **Điểm yếu** | Quá phức tạp cho người mới, tốn thời gian nhập liệu, không phù hợp khi mệt |
-| **Đối thủ cạnh tranh?** | ⚠️ Gián tiếp |
+| **Đối thủ cạnh tranh?** | Gián tiếp |
 
 ### Daylio
 | | |
@@ -24,7 +22,7 @@
 | **Mô tả** | Ứng dụng theo dõi tâm trạng và hoạt động hàng ngày |
 | **Điểm mạnh** | Nhập liệu nhanh bằng icon, biểu đồ thống kê đẹp, theo dõi dài hạn tốt |
 | **Điểm yếu** | Chỉ ghi nhận tâm trạng, không đưa ra quyết định hành động |
-| **Đối thủ cạnh tranh?** | ⚠️ Gián tiếp |
+| **Đối thủ cạnh tranh?** | Gián tiếp |
 
 ### ChatGPT
 | | |
@@ -32,15 +30,15 @@
 | **Mô tả** | Công cụ AI hỗ trợ tư vấn mọi lĩnh vực |
 | **Điểm mạnh** | Thông minh, linh hoạt, có thể hỏi bất cứ điều gì |
 | **Điểm yếu** | Phải gõ văn bản dài (mệt), câu trả lời chung chung, không chuyên sâu tâm lý |
-| **Đối thủ cạnh tranh?** | ⚠️ Gián tiếp |
+| **Đối thủ cạnh tranh?** | Gián tiếp |
 
-### 📱 Focus To-Do (Pomodoro)
+### Focus To-Do (Pomodoro)
 | | |
 |:---|:---|
 | **Mô tả** | Kết hợp quản lý task và đồng hồ đếm ngược Pomodoro |
 | **Điểm mạnh** | Đa chức năng, có thống kê, đồng bộ đa nền tảng |
 | **Điểm yếu** | Mặc định người dùng ĐÃ SẴN SÀNG làm việc, không giải quyết sự mơ hồ ban đầu |
-| **Đối thủ cạnh tranh?** | ⚠️ Gián tiếp |
+| **Đối thủ cạnh tranh?** | Gián tiếp |
 
 ## 2. Bảng so sánh tổng hợp (Comparison Table)
 
