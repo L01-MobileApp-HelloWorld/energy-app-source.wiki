@@ -41,4 +41,4 @@ Việc đánh giá sai dẫn đến hai hệ lụy nghiêm trọng:
 
 ---
 
-[🏠 Về trang chủ](Home)
+[🏠 Về trang chủ](Home) | [🔍 Market Research](Market-Research)
