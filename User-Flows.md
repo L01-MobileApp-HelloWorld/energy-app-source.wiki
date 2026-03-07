@@ -119,18 +119,23 @@ graph TD
 graph TD
     A["Người dùng mở app"] --> B{Kiểm tra kết nối}
     
-    B -- "Không có mạng" --> C["Hiển thị thông báo nhẹ:<br/>Đang ở chế độ offline"]
-    B -- "Có mạng" --> D["Hoạt động bình thường"]
+    B -- "Offline" --> C["Hiển thị thông báo:<br/>Chế độ ngoại tuyến"]
+    B -- "Online" --> D["Hoạt động bình thường"]
     
-    C --> E["Vẫn cho phép<br/>làm bài kiểm tra"]
-    E --> F["Lưu kết quả<br/>vào bộ nhớ máy"]
+    C --> E["Cho phép làm bài test<br/>(Dữ liệu lưu tại chỗ)"]
+    D --> E
     
-    F --> G{Khi có mạng trở lại}
-    G --> H["Tự động đồng bộ<br/>lịch sử (nếu cần)"]
+    E --> F["Tính điểm & Trả kết quả<br/>ngay lập tức"]
     
-    style C fill:#e1f5fe
-    style E fill:#e1f5fe
-    style F fill:#e1f5fe
+    F --> G["Lưu vào Lịch sử (Local DB)"]
+    
+    G --> H{Có mạng trở lại?}
+    H -- "Có" --> I["Tự động đồng bộ lên Cloud<br/>(Nếu đã đăng nhập)"]
+    H -- "Không" --> J["Giữ dữ liệu an toàn trên máy"]
+    
+    style C fill:#fff9c4,stroke:#fbc02d
+    style E fill:#e1f5fe,stroke:#01579b
+    style F fill:#e1f5fe,stroke:#01579b
 ```
 
 ### 2.4 Luồng xử lý khi người dùng nhập dữ liệu không hợp lệ
